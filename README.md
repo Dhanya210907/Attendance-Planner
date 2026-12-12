@@ -1,4 +1,4 @@
-## Attendance Planner
+# Attendance Planner
 
 ## About
 
