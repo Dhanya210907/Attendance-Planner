@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "Attendance Planner",
+    "slug": "attendance-planner",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "attendance-planner",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#f3f6fc",
+      "image": "./assets/images/icon.png",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": false
+    },
+    "android": {
+      "package": "com.sreedhanyata.attendanceplanner"
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/icon.png",
+      "name": "Attendance Planner",
+      "shortName": "Attendance",
+      "description": "Track attendance, plan classes, and stay on target.",
+      "themeColor": "#3266cf",
+      "backgroundColor": "#f3f6fc",
+      "display": "standalone",
+      "startUrl": ".",
+      "scope": ".",
+      "orientation": "portrait"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "eas": {
+        "projectId": "bf3b0ecf-fce0-41d7-8022-613c55e464e4"
+      }
+    },
+    "owner": "dhanya_21"
+  }
+}
